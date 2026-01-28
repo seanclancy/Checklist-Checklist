@@ -1,6 +1,6 @@
 {
  "dependencies": {
-  "gulp": "^3.9.1",
+  "gulp": "^5.0.1",
   "gulp-rename": "^1.2.2",
   "gulp-wrapper": "^1.0.0"
  },
